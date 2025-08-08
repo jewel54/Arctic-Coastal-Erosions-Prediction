@@ -1,7 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-Created on Mon Jul 28 17:54:33 2025
-
 @author: Nazmul Huda Jewel
 Arctic Coastal Erosion prediction phase 1 (only synthetic data and hyphothetical scenaio
 """
